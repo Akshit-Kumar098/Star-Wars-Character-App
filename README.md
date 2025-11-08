@@ -1,16 +1,55 @@
-# React + Vite
+# 🌌 Star War Character App
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A React + Vite based web application that displays Star Wars characters using the **SWAPI** (Star Wars API).  
+The app includes a **JWT-based fake login system**, character listing with pagination, species-based UI theme, and a modal to view full details of each character.
 
-Currently, two official plugins are available:
+This project is deployed on Netlify and can be accessed here: https://charming-dragon-ef6d37.netlify.app/
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
 
-## React Compiler
+## 🚀 Tech Stack
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+| Technology | Usage |
+|------------|--------|
+| **React (Vite)** | Frontend framework |
+| **Tailwind CSS** | UI styling |
+| **SWAPI** | Public REST API for Star Wars data |
+| **JWT (Dummy)** | Fake authentication for login |
+| **JavaScript (ES6+)** | Core logic & state management |
 
-## Expanding the ESLint configuration
+## 🛠️ Installation & Running Locally
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+Make sure Node.js is installed (v16+ recommended)
+
+###  Clone the repository
+
+```bash
+git clone https://github.com/Akshit-Kumar098/Star-Wars-Character-App
+cd star-war-character-app
+npm install
+npm run dev
+
+## 🔥 Features
+✅ User login with fake JWT authentication  
+✅ Protected routes — user must be logged in to access the app  
+✅ Fetch characters from SWAPI (`https://swapi.dev/api/people`)  
+✅ Pagination to navigate across character pages  
+✅ Random image assigned to each character card  
+✅ Species-based card background color styling  
+✅ Modal view to show detailed character information  
+✅ Responsive UI built with Tailwind CSS  
+
+
+Fake JWT Authentication Flow
+User enters email & password on Login page
+On successful match, a dummy JWT token is generated and stored in LocalStorage
+App checks token to allow or restrict page access
+Logout removes token and redirects to Login page
+
+🌍 API Used
+API	Description
+https://swapi.dev/api/people	Fetches Star Wars characters
+https://swapi.dev/api/species	Fetches species details per character
+
+🧑‍💻 Author
+Akshit Kumar
+Front-End Developer
